@@ -39,7 +39,7 @@ export interface Page<T> {
 }
 
 export interface LoginRequest {
-    userNameOrEmail: string;
+    usernameOrEmail: string;
     password: string;
 }
 

@@ -20,6 +20,7 @@ api.interceptors.response.use(
         const isLogin = error.config?.url?.includes("/api/users/login");
         if(error.response?.status === 401 && !isLogin) {
             localStorage.removeItem("token");
+            localStorage.removeItem("user");
             window.location.href = "/login";
         }
         return Promise.reject(error);
